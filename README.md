@@ -1,4 +1,4 @@
-A revolver module (no actual projectiles) containing and ESP32 and an IMU designed for a quick draw game between 2 devices. The device could theoreticlaly be reprogrammed as a game controller. This was made for week 5 of hack club's half life event.
+A revolver module (no actual projectiles) containing and ESP32 and an IMU designed for a quick draw game between 2 devices. The device could theoreticlaly be reprogrammed as a game controller. This was made for week 5 of hack club's half life event. Note that the BOM.csv is for 2 devices.
 
 ![alt text](images/Wiring.png)
 
